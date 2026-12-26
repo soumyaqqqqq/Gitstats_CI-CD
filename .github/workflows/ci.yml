@@ -29,11 +29,9 @@ jobs:
         run: uv sync --locked
 
       - name: Check Python syntax
-        run: |
-          uv run python -m compileall -q src/
+        run: uv run python -m compileall -q src/
 
-            - name: Check project imports
+      - name: Check project imports
         env:
-           PYTHONPATH: src
-           run: |
-              uv run python -c "import gitstats_ci_cd.run"
+          PYTHONPATH: src
+        run: uv run python -c "import gitstats_ci_cd.run"
