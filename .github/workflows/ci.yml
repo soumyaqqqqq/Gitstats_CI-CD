@@ -34,4 +34,4 @@ jobs:
       - name: Check project imports
         env:
           PYTHONPATH: src
-        run: uv run python -c "import gitstats_ci_cd.run"
+        run: uv run python -c "import gitstats_ci_cd"
