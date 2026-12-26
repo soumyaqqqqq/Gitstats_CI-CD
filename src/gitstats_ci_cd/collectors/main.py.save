@@ -1,19 +1,20 @@
 
 import json
-import sys
 from pathlib import Path
 from datetime import datetime, timezone
 
-# Ensure project root is available
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(PROJECT_ROOT))
-
-from src.collectors.github_api import (
+from gitstats_ci_cd.collectors.github_api import (
     get_profile,
     get_repositories,
     get_contributions,
 )
 
+from gitstats_ci_cd.collectors.languages import collect_language_stats
+
+``# Project root
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
+
+# JSON output location
 OUTPUT_FILE = PROJECT_ROOT / "data" / "stats.json"
 
 
@@ -35,16 +36,6 @@ def process_repositories(repositories):
         for repo in owned_repositories
     )
 
-    languages = {}
-
-    for repo in owned_repositories:
-        language = repo.get("language")
-
-        if language:
-            languages[language] = (
-                languages.get(language, 0) + 1
-            )
-
     top_repositories = sorted(
         owned_repositories,
         key=lambda repo: repo.get("stargazers_count", 0),
@@ -55,7 +46,7 @@ def process_repositories(repositories):
         "total_repositories": len(owned_repositories),
         "total_stars": total_stars,
         "total_forks": total_forks,
-        "languages": languages,
+
         "top_repositories": [
             {
                 "name": repo["name"],
@@ -63,6 +54,7 @@ def process_repositories(repositories):
                 "forks": repo.get("forks_count", 0),
                 "url": repo["html_url"],
                 "language": repo.get("language"),
+                "description": repo.get("description"),
             }
             for repo in top_repositories
         ],
@@ -72,29 +64,42 @@ def process_repositories(repositories):
 def collect_stats():
     """Collect and combine GitHub statistics."""
 
-    print("Starting GitHub statistics collection...")
+    print("\nStarting GitHub statistics collection...\n")
 
     try:
+
         # 1. Fetch profile
-        print("Fetching profile information...")
+        print("[1/5] Fetching profile information...")
+
         profile = get_profile()
 
         # 2. Fetch repositories
-        print("Fetching repositories...")
+        print("[2/5] Fetching repositories...")
+
         repositories = get_repositories()
 
         # 3. Process repository statistics
-        print("Processing repository statistics...")
+        print("[3/5] Processing repository statistics...")
+
         repository_stats = process_repositories(
             repositories
         )
 
-        # 4. Fetch contributions
-        print("Fetching contribution statistics...")
+        # 4. Collect actual language bytes
+        print("[4/5] Collecting language statistics...")
+
+        language_stats = collect_language_stats(
+            repositories
+        )
+
+        # 5. Fetch contributions
+        print("[5/5] Fetching contribution statistics...")
+
         contributions = get_contributions()
 
-        # 5. Combine all statistics
+        # Combine all statistics
         stats = {
+
             "profile": {
                 "username": profile["login"],
                 "name": profile.get("name"),
@@ -107,7 +112,10 @@ def collect_stats():
 
             "repositories": repository_stats,
 
+            "language_distribution": language_stats,
+
             "contributions": {
+
                 "total_contributions":
                     contributions[
                         "contributionCalendar"
@@ -155,7 +163,7 @@ def collect_stats():
             },
         }
 
-        # 6. Save JSON
+        # Save JSON
         OUTPUT_FILE.parent.mkdir(
             parents=True,
             exist_ok=True
@@ -166,29 +174,44 @@ def collect_stats():
             encoding="utf-8"
         )
 
-        print("\nGitHub statistics collected successfully!")
+        print("\n" + "=" * 45)
+        print("GITHUB STATISTICS COLLECTED SUCCESSFULLY")
+        print("=" * 45)
+
         print(f"Username: {profile['login']}")
+
         print(
             f"Repositories: "
             f"{repository_stats['total_repositories']}"
         )
+
         print(
             f"Stars: "
             f"{repository_stats['total_stars']}"
         )
+
         print(
             f"Forks: "
             f"{repository_stats['total_forks']}"
         )
+
+        print(
+            f"Languages: "
+            f"{len(language_stats['languages'])}"
+        )
+
         print(
             f"Contributions: "
             f"{stats['contributions']['total_contributions']}"
         )
-        print(f"\nOutput saved to: {OUTPUT_FILE}")
+
+        print(f"\nOutput: {OUTPUT_FILE}")
 
     except Exception as error:
+
         print("\nStatistics collection failed!")
         print(f"Error: {error}")
+
         raise
 
 

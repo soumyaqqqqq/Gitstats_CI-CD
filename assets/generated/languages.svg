@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="437" viewBox="0 0 760 437">
+<rect width="760" height="437" rx="8" fill="#0d1117"/>
+<text x="30" y="43" fill="#f0f6fc" font-size="25" font-weight="bold">Language Distribution</text>
+<text x="30" y="68" fill="#8b949e" font-size="13">Based on actual code bytes across repositories</text>
+<rect x="30.00" y="100" width="647.99" height="15" fill="#3572A5"/>
+<rect x="677.99" y="100" width="21.07" height="15" fill="#8b949e"/>
+<rect x="699.06" y="100" width="10.43" height="15" fill="#DA5B0B"/>
+<rect x="709.49" y="100" width="6.02" height="15" fill="#555555"/>
+<rect x="715.51" y="100" width="5.81" height="15" fill="#f34b7d"/>
+<rect x="721.32" y="100" width="4.27" height="15" fill="#A97BFF"/>
+<rect x="725.59" y="100" width="2.17" height="15" fill="#f1e05a"/>
+<rect x="727.76" y="100" width="0.70" height="15" fill="#e34c26"/>
+<rect x="728.46" y="100" width="0.49" height="15" fill="#563d7c"/>
+<rect x="728.95" y="100" width="0.35" height="15" fill="#8b949e"/>
+<rect x="729.30" y="100" width="0.35" height="15" fill="#8b949e"/>
+<rect x="729.65" y="100" width="0.21" height="15" fill="#8b949e"/>
+<rect x="729.86" y="100" width="0.07" height="15" fill="#8b949e"/>
+<rect x="729.93" y="100" width="0.07" height="15" fill="#8b949e"/>
+<circle cx="35" cy="145" r="5" fill="#3572A5"/>
+<text x="49" y="150" fill="#f0f6fc" font-size="14" font-weight="bold">Python</text>
+<text x="275" y="150" fill="#f0f6fc" font-size="14" font-weight="bold" text-anchor="end">92.57%</text>
+<text x="49" y="165" fill="#8b949e" font-size="11">77.14 MB</text>
+<circle cx="395" cy="145" r="5" fill="#8b949e"/>
+<text x="409" y="150" fill="#f0f6fc" font-size="14" font-weight="bold">Cython</text>
+<text x="635" y="150" fill="#f0f6fc" font-size="14" font-weight="bold" text-anchor="end">3.01%</text>
+<text x="409" y="165" fill="#8b949e" font-size="11">2.51 MB</text>
+<circle cx="35" cy="179" r="5" fill="#DA5B0B"/>
+<text x="49" y="184" fill="#f0f6fc" font-size="14" font-weight="bold">Jupyter Notebook</text>
+<text x="275" y="184" fill="#f0f6fc" font-size="14" font-weight="bold" text-anchor="end">1.49%</text>
+<text x="49" y="199" fill="#8b949e" font-size="11">1.24 MB</text>
+<circle cx="395" cy="179" r="5" fill="#555555"/>
+<text x="409" y="184" fill="#f0f6fc" font-size="14" font-weight="bold">C</text>
+<text x="635" y="184" fill="#f0f6fc" font-size="14" font-weight="bold" text-anchor="end">0.86%</text>
+<text x="409" y="199" fill="#8b949e" font-size="11">718.9 KB</text>
+<circle cx="35" cy="213" r="5" fill="#f34b7d"/>
+<text x="49" y="218" fill="#f0f6fc" font-size="14" font-weight="bold">C++</text>
+<text x="275" y="218" fill="#f0f6fc" font-size="14" font-weight="bold" text-anchor="end">0.83%</text>
+<text x="49" y="233" fill="#8b949e" font-size="11">689.8 KB</text>
+<circle cx="395" cy="213" r="5" fill="#A97BFF"/>
+<text x="409" y="218" fill="#f0f6fc" font-size="14" font-weight="bold">Kotlin</text>
+<text x="635" y="218" fill="#f0f6fc" font-size="14" font-weight="bold" text-anchor="end">0.61%</text>
+<text x="409" y="233" fill="#8b949e" font-size="11">507.6 KB</text>
+<circle cx="35" cy="247" r="5" fill="#f1e05a"/>
+<text x="49" y="252" fill="#f0f6fc" font-size="14" font-weight="bold">JavaScript</text>
+<text x="275" y="252" fill="#f0f6fc" font-size="14" font-weight="bold" text-anchor="end">0.31%</text>
+<text x="49" y="267" fill="#8b949e" font-size="11">260.2 KB</text>
+<circle cx="395" cy="247" r="5" fill="#e34c26"/>
+<text x="409" y="252" fill="#f0f6fc" font-size="14" font-weight="bold">HTML</text>
+<text x="635" y="252" fill="#f0f6fc" font-size="14" font-weight="bold" text-anchor="end">0.10%</text>
+<text x="409" y="267" fill="#8b949e" font-size="11">84.6 KB</text>
+<text x="30" y="422" fill="#8b949e" font-size="12">+ 7 more languages</text>
+</svg>

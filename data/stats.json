@@ -12,91 +12,137 @@
         "total_repositories": 16,
         "total_stars": 1,
         "total_forks": 1,
-        "languages": {
-            "Jupyter Notebook": 5,
-            "Kotlin": 1,
-            "Python": 2,
-            "JavaScript": 1,
-            "HTML": 3
-        },
         "top_repositories": [
             {
                 "name": "Samsung_hackathon",
                 "stars": 1,
                 "forks": 0,
                 "url": "https://github.com/soumyaqqqqq/Samsung_hackathon",
-                "language": "Kotlin"
+                "language": "Kotlin",
+                "description": null
             },
             {
                 "name": "vehicle_fraud_detection",
                 "stars": 0,
                 "forks": 0,
                 "url": "https://github.com/soumyaqqqqq/vehicle_fraud_detection",
-                "language": "Jupyter Notebook"
+                "language": "Jupyter Notebook",
+                "description": null
             },
             {
                 "name": "samsung_phase_2",
                 "stars": 0,
                 "forks": 0,
                 "url": "https://github.com/soumyaqqqqq/samsung_phase_2",
-                "language": null
+                "language": null,
+                "description": null
             },
             {
                 "name": "Multinomial-Naive-Bayes-Classifier-",
                 "stars": 0,
                 "forks": 0,
                 "url": "https://github.com/soumyaqqqqq/Multinomial-Naive-Bayes-Classifier-",
-                "language": "Jupyter Notebook"
+                "language": "Jupyter Notebook",
+                "description": null
             },
             {
                 "name": "Decision-tree-Gini-Entropy-Split",
                 "stars": 0,
                 "forks": 0,
                 "url": "https://github.com/soumyaqqqqq/Decision-tree-Gini-Entropy-Split",
-                "language": "Jupyter Notebook"
+                "language": "Jupyter Notebook",
+                "description": null
+            }
+        ]
+    },
+    "language_distribution": {
+        "total_bytes": 83329618,
+        "languages": [
+            {
+                "name": "Python",
+                "bytes": 77141221,
+                "percentage": 92.57
+            },
+            {
+                "name": "Cython",
+                "bytes": 2512368,
+                "percentage": 3.01
+            },
+            {
+                "name": "Jupyter Notebook",
+                "bytes": 1243757,
+                "percentage": 1.49
+            },
+            {
+                "name": "C",
+                "bytes": 718933,
+                "percentage": 0.86
+            },
+            {
+                "name": "C++",
+                "bytes": 689780,
+                "percentage": 0.83
+            },
+            {
+                "name": "Kotlin",
+                "bytes": 507591,
+                "percentage": 0.61
+            },
+            {
+                "name": "JavaScript",
+                "bytes": 260163,
+                "percentage": 0.31
+            },
+            {
+                "name": "HTML",
+                "bytes": 84602,
+                "percentage": 0.1
+            },
+            {
+                "name": "CSS",
+                "bytes": 59955,
+                "percentage": 0.07
+            },
+            {
+                "name": "Fortran",
+                "bytes": 39766,
+                "percentage": 0.05
+            },
+            {
+                "name": "Meson",
+                "bytes": 37583,
+                "percentage": 0.05
+            },
+            {
+                "name": "PowerShell",
+                "bytes": 23695,
+                "percentage": 0.03
+            },
+            {
+                "name": "Go Template",
+                "bytes": 8715,
+                "percentage": 0.01
+            },
+            {
+                "name": "Batchfile",
+                "bytes": 1362,
+                "percentage": 0.0
+            },
+            {
+                "name": "Smarty",
+                "bytes": 127,
+                "percentage": 0.0
             }
         ]
     },
     "contributions": {
-        "total_contributions": 88,
-        "commits": 27,
+        "total_contributions": 90,
+        "commits": 26,
         "issues": 2,
         "pull_requests": 9,
-        "repository_contributions": 13,
-        "restricted_contributions": 37,
+        "repository_contributions": 12,
+        "restricted_contributions": 41,
         "calendar": [
-            {
-                "contributionDays": [
-                    {
-                        "date": "2025-12-14",
-                        "contributionCount": 0
-                    },
-                    {
-                        "date": "2025-12-15",
-                        "contributionCount": 0
-                    },
-                    {
-                        "date": "2025-12-16",
-                        "contributionCount": 0
-                    },
-                    {
-                        "date": "2025-12-17",
-                        "contributionCount": 0
-                    },
-                    {
-                        "date": "2025-12-18",
-                        "contributionCount": 0
-                    },
-                    {
-                        "date": "2025-12-19",
-                        "contributionCount": 2
-                    },
-                    {
-                        "date": "2025-12-20",
-                        "contributionCount": 0
-                    }
-                ]
-            },
             {
                 "contributionDays": [
                     {
@@ -1760,11 +1806,43 @@
                         "contributionCount": 1
                     }
                 ]
+            },
+            {
+                "contributionDays": [
+                    {
+                        "date": "2026-12-20",
+                        "contributionCount": 0
+                    },
+                    {
+                        "date": "2026-12-21",
+                        "contributionCount": 0
+                    },
+                    {
+                        "date": "2026-12-22",
+                        "contributionCount": 0
+                    },
+                    {
+                        "date": "2026-12-23",
+                        "contributionCount": 0
+                    },
+                    {
+                        "date": "2026-12-24",
+                        "contributionCount": 1
+                    },
+                    {
+                        "date": "2026-12-25",
+                        "contributionCount": 0
+                    },
+                    {
+                        "date": "2026-12-26",
+                        "contributionCount": 3
+                    }
+                ]
             }
         ]
     },
     "metadata": {
-        "updated_at": "2026-12-19T14:44:29.251130+00:00",
+        "updated_at": "2026-12-26T11:20:35.363121+00:00",
         "repositories_collected": 18
     }
 }

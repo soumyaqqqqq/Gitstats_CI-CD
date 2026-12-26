@@ -4,7 +4,7 @@ import math
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 
 INPUT_FILE = ROOT / "data" / "stats.json"
 OUTPUT_DIR = ROOT / "assets" / "generated"

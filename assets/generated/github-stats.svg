@@ -5,13 +5,13 @@
 <text x="30" y="91" fill="#8b949e" font-size="15" font-weight="600">Total Stars Earned:</text>
 <text x="340" y="91" fill="#f0f6fc" font-size="15" font-weight="bold">1</text>
 <text x="30" y="126" fill="#8b949e" font-size="15" font-weight="600">Total Commits (last year):</text>
-<text x="340" y="126" fill="#f0f6fc" font-size="15" font-weight="bold">27</text>
+<text x="340" y="126" fill="#f0f6fc" font-size="15" font-weight="bold">26</text>
 <text x="30" y="161" fill="#8b949e" font-size="15" font-weight="600">Total PRs:</text>
 <text x="340" y="161" fill="#f0f6fc" font-size="15" font-weight="bold">9</text>
 <text x="30" y="196" fill="#8b949e" font-size="15" font-weight="600">Total Issues:</text>
 <text x="340" y="196" fill="#f0f6fc" font-size="15" font-weight="bold">2</text>
 <text x="30" y="231" fill="#8b949e" font-size="15" font-weight="600">Contributed to (last year):</text>
-<text x="340" y="231" fill="#f0f6fc" font-size="15" font-weight="bold">13</text>
-<g transform="rotate(-90 540 145)"><circle cx="540" cy="145" r="55" fill="none" stroke="#3178c6" stroke-width="10" stroke-dasharray="143.99 201.59" stroke-dashoffset="0.00"/><circle cx="540" cy="145" r="55" fill="none" stroke="#f1e05a" stroke-width="10" stroke-dasharray="86.39 259.18" stroke-dashoffset="-143.99"/><circle cx="540" cy="145" r="55" fill="none" stroke="#3572A5" stroke-width="10" stroke-dasharray="57.60 287.98" stroke-dashoffset="-230.38"/><circle cx="540" cy="145" r="55" fill="none" stroke="#e34c26" stroke-width="10" stroke-dasharray="28.80 316.78" stroke-dashoffset="-287.98"/><circle cx="540" cy="145" r="55" fill="none" stroke="#b07219" stroke-width="10" stroke-dasharray="28.80 316.78" stroke-dashoffset="-316.78"/><text x="540" y="152" text-anchor="middle" fill="#f0f6fc" font-size="24" font-weight="bold">J</text></g>
-<text x="540" y="225" text-anchor="middle" fill="#8b949e" font-size="12">Jupyter Notebook</text>
+<text x="340" y="231" fill="#f0f6fc" font-size="15" font-weight="bold">12</text>
+<circle cx="540" cy="145" r="55" fill="none" stroke="#30363d" stroke-width="9"/>
+<text x="540" y="225" text-anchor="middle" fill="#8b949e" font-size="12">N/A</text>
 </svg>
