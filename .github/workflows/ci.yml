@@ -32,6 +32,8 @@ jobs:
         run: |
           uv run python -m compileall -q src/
 
-      - name: Check project imports
-        run: |
-          uv run python -c "import gitstats_ci_cd.run"
+            - name: Check project imports
+        env:
+           PYTHONPATH: src
+           run: |
+              uv run python -c "import gitstats_ci_cd.run"
